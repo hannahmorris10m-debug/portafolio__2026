@@ -1,0 +1,13 @@
+IMPORTANTE: ESTE ZIP DEBE DESCOMPRIMIRSE ANTES DE SUBIRLO A GITHUB.
+
+No subas el archivo .zip directamente: GitHub no lo descomprime automáticamente.
+
+1. Clic derecho al ZIP > Extraer todo.
+2. Abre la carpeta extraída.
+3. Sube todos los archivos y carpetas que están dentro, conservando css/, img/, js/ y docs/.
+4. index.html debe quedar directamente en la raíz del repositorio.
+5. Activa GitHub Pages desde Settings > Pages > Deploy from a branch > main > /(root).
+
+Portafolio: https://hannahmorris10m-debug.github.io/portafolio_2026/
+GitHub: https://github.com/hannahmorris10m-debug
+LinkedIn: https://www.linkedin.com/in/hannah-morris-garrido-7621b741b/
